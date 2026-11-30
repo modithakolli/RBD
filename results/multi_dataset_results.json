@@ -1,0 +1,86 @@
+[
+  {
+    "dataset": "UNSW-NB15",
+    "n_rows_used": 15000,
+    "n_features": 9,
+    "poison_rate_pct": 2.0,
+    "suspicion_score": 0.4067,
+    "detected": false,
+    "verdict": "CLEAN",
+    "false_positive_score": 0.4071,
+    "fp_correct": true,
+    "attack_success_rate_pct": 99.66,
+    "avg_clean_distance": 3.5201,
+    "avg_poisoned_distance": 3.4729,
+    "repeated_trials_mean": 0.4027,
+    "repeated_trials_std": 0.0025,
+    "repeated_trials_ci90": [
+      0.4004,
+      0.4057
+    ],
+    "trial_scores": [
+      0.4003,
+      0.4062,
+      0.4017
+    ],
+    "auc_rbd": 0.4,
+    "auc_lv_baseline": 1.0,
+    "elapsed_s": 91.6
+  },
+  {
+    "dataset": "NSL-KDD",
+    "n_rows_used": 12000,
+    "n_features": 41,
+    "poison_rate_pct": 2.0,
+    "suspicion_score": 0.4269,
+    "detected": false,
+    "verdict": "CLEAN",
+    "false_positive_score": 0.4268,
+    "fp_correct": true,
+    "attack_success_rate_pct": 100.0,
+    "avg_clean_distance": 51.0989,
+    "avg_poisoned_distance": 48.4265,
+    "repeated_trials_mean": 0.4424,
+    "repeated_trials_std": 0.0279,
+    "repeated_trials_ci90": [
+      0.4207,
+      0.4761
+    ],
+    "trial_scores": [
+      0.4818,
+      0.4202,
+      0.4253
+    ],
+    "auc_rbd": 0.56,
+    "auc_lv_baseline": 0.0,
+    "elapsed_s": 92.1
+  },
+  {
+    "dataset": "BreastCancer",
+    "n_rows_used": 569,
+    "n_features": 30,
+    "poison_rate_pct": 2.0,
+    "suspicion_score": 0.3917,
+    "detected": false,
+    "verdict": "CLEAN",
+    "false_positive_score": 0.3903,
+    "fp_correct": true,
+    "attack_success_rate_pct": 98.61,
+    "avg_clean_distance": 4.697,
+    "avg_poisoned_distance": 4.7759,
+    "repeated_trials_mean": 0.3875,
+    "repeated_trials_std": 0.0046,
+    "repeated_trials_ci90": [
+      0.382,
+      0.3913
+    ],
+    "trial_scores": [
+      0.3914,
+      0.3811,
+      0.3899
+    ],
+    "auc_rbd": 0.56,
+    "auc_lv_baseline": 0.0,
+    "elapsed_s": 6.0
+  }
+]

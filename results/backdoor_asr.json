@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-11-26T12:33:49.519934+00:00",
+  "split": {
+    "test_fraction": 0.2,
+    "random_state": 42,
+    "total_test_samples": 32064,
+    "malware_test_samples": 16032
+  },
+  "clean_accuracy_on_held_out": 0.7588572854291418,
+  "benign_accuracy_on_held_out": 0.5215194610778443,
+  "attack_success_rate_pct": 99.9750499001996,
+  "triggered_samples_misclassified": 16028,
+  "note": "ASR measured on held-out 20 % split not seen during training. High ASR with high clean accuracy confirms targeted backdoor."
+}

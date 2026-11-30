@@ -1,0 +1,22 @@
+{
+  "n_shadows": 9,
+  "backdoored_mean": 0.3986,
+  "backdoored_std": 0.0042,
+  "backdoored_min": 0.3909,
+  "backdoored_max": 0.4037,
+  "backdoored_scores": [
+    0.3951,
+    0.3909,
+    0.3996,
+    0.3972,
+    0.3994,
+    0.4016,
+    0.4029,
+    0.3932,
+    0.4037,
+    0.4025
+  ],
+  "clean_mean": 0.4143,
+  "clean_std": 0.0631,
+  "separation": -0.0157
+}

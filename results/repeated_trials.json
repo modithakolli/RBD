@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-26T12:36:19.066005+00:00",
+  "n_trials": 5,
+  "size_matched_n": 160316,
+  "seeds": [
+    0,
+    97,
+    194,
+    291,
+    388
+  ],
+  "individual_scores": [
+    0.6062944599625245,
+    0.572233636721542,
+    0.5562162915184864,
+    0.949573076550977,
+    1.0
+  ],
+  "mean_suspicion_score": 0.736863492950706,
+  "std_suspicion_score": 0.19558673862013282,
+  "ci_5_95": [
+    0.5594197605590975,
+    0.9899146153101954
+  ],
+  "verdict": "BACKDOOR DETECTED",
+  "confidence": "LOW",
+  "interpretation": "Mean suspicion 0.7369 \u00b1 0.1956 over 5 independent shadow populations. Wide variance \u2014 consider increasing n_trials or shadow population size."
+}

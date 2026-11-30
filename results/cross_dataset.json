@@ -1,0 +1,98 @@
+[
+  {
+    "dataset": "UNSW-NB15",
+    "n_rows": 8000,
+    "n_features": 10,
+    "poison_rate_pct": 2.0,
+    "suspicion_score": 0.3799,
+    "detected": false,
+    "verdict": "CLEAN",
+    "false_positive_score": 0.3806,
+    "fp_correct": true,
+    "attack_success_rate_pct": 99.75,
+    "avg_clean_distance": 0.0596,
+    "avg_poisoned_distance": 0.062,
+    "repeated_trials": {
+      "mean": 0.4107,
+      "std": 0.1149,
+      "ci_90": [
+        0.2444,
+        0.5323
+      ],
+      "scores": [
+        0.4441,
+        0.5419,
+        0.2163,
+        0.3571,
+        0.4942
+      ],
+      "verdict": "UNCERTAIN"
+    },
+    "auc_vs_clean": 0.48,
+    "elapsed_s": 68.09
+  },
+  {
+    "dataset": "NSL-KDD",
+    "n_rows": 8000,
+    "n_features": 41,
+    "poison_rate_pct": 2.0,
+    "suspicion_score": 0.3032,
+    "detected": false,
+    "verdict": "CLEAN",
+    "false_positive_score": 0.3496,
+    "fp_correct": true,
+    "attack_success_rate_pct": 99.19,
+    "avg_clean_distance": 0.0677,
+    "avg_poisoned_distance": 0.0822,
+    "repeated_trials": {
+      "mean": 0.3997,
+      "std": 0.0625,
+      "ci_90": [
+        0.3338,
+        0.489
+      ],
+      "scores": [
+        0.3458,
+        0.5041,
+        0.3308,
+        0.3887,
+        0.4289
+      ],
+      "verdict": "UNCERTAIN"
+    },
+    "auc_vs_clean": 0.4,
+    "elapsed_s": 67.17
+  },
+  {
+    "dataset": "BreastCancer",
+    "n_rows": 569,
+    "n_features": 30,
+    "poison_rate_pct": 2.0,
+    "suspicion_score": 0.3999,
+    "detected": false,
+    "verdict": "CLEAN",
+    "false_positive_score": 0.3902,
+    "fp_correct": true,
+    "attack_success_rate_pct": 100.0,
+    "avg_clean_distance": 0.0399,
+    "avg_poisoned_distance": 0.0399,
+    "repeated_trials": {
+      "mean": 0.4226,
+      "std": 0.0507,
+      "ci_90": [
+        0.3722,
+        0.4894
+      ],
+      "scores": [
+        0.3889,
+        0.4739,
+        0.368,
+        0.4933,
+        0.3891
+      ],
+      "verdict": "UNCERTAIN"
+    },
+    "auc_vs_clean": 0.64,
+    "elapsed_s": 6.36
+  }
+]

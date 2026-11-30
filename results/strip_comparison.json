@@ -1,0 +1,14 @@
+[
+  {
+    "dataset": "UNSW-NB15",
+    "strip_auc": 0.97,
+    "strip_tpr": 0.0,
+    "strip_fpr": 0.0,
+    "strip_fp_detection_rate": 0.0,
+    "mean_clean_entropy": 0.253,
+    "mean_trig_entropy": 0.0,
+    "rbd_score": 0.4512,
+    "rbd_fp_score": 0.4462,
+    "rbd_detected": false
+  }
+]

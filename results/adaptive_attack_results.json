@@ -1,0 +1,26 @@
+[
+  {
+    "attack": "noisy_trigger",
+    "score": 0.4957,
+    "asr": 99.26,
+    "detected": false
+  },
+  {
+    "attack": "low_rate_0.5pct",
+    "score": 0.3476,
+    "asr": 99.66,
+    "detected": false
+  },
+  {
+    "attack": "smooth_early_stop",
+    "score": 0.3564,
+    "asr": 99.66,
+    "detected": false
+  },
+  {
+    "attack": "alt_feature_trigger",
+    "score": 0.5001,
+    "asr": 99.6,
+    "detected": false
+  }
+]

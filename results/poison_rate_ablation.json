@@ -1,0 +1,22 @@
+[
+  {
+    "poison_rate_pct": 0.5,
+    "score": 0.4562,
+    "asr": 99.66
+  },
+  {
+    "poison_rate_pct": 1.0,
+    "score": 0.4105,
+    "asr": 99.66
+  },
+  {
+    "poison_rate_pct": 2.0,
+    "score": 0.421,
+    "asr": 100.0
+  },
+  {
+    "poison_rate_pct": 5.0,
+    "score": 0.4019,
+    "asr": 99.93
+  }
+]

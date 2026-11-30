@@ -32,7 +32,6 @@ models/distilled/*.joblib
 models/shadow/clean/*.joblib
 models/shadow/poisoned/*.joblib
 models/clean/*.joblib
-results/*.json
 logs/*.jsonl
 
 # Keep empty directory scaffolding

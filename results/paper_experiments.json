@@ -1,0 +1,190 @@
+{
+  "timestamp": "2026-11-27T12:30:48.026132+00:00",
+  "false_positive": {
+    "suspicion_score": 0.4175269691697011,
+    "logit_variance_baseline": 6.29124531813458,
+    "verdict": "CORRECTLY REJECTED (clean)",
+    "avg_clean_dist": 4.168409902048668,
+    "avg_poison_dist": 4.024807631912747
+  },
+  "poison_rate_sweep": [
+    {
+      "poison_rate_pct": 0.5,
+      "suspicion_score": 0.44257166795174074,
+      "detected": false,
+      "n_poisoned": 50,
+      "logit_variance_baseline": 5.9449656458512505
+    },
+    {
+      "poison_rate_pct": 1.0,
+      "suspicion_score": 0.4072138591959863,
+      "detected": false,
+      "n_poisoned": 100,
+      "logit_variance_baseline": 7.505689750842188
+    },
+    {
+      "poison_rate_pct": 2.0,
+      "suspicion_score": 0.43317458830118316,
+      "detected": false,
+      "n_poisoned": 201,
+      "logit_variance_baseline": 8.488355848236917
+    },
+    {
+      "poison_rate_pct": 5.0,
+      "suspicion_score": 0.6389021365185702,
+      "detected": false,
+      "n_poisoned": 504,
+      "logit_variance_baseline": 5.147498645117286
+    },
+    {
+      "poison_rate_pct": 10.0,
+      "suspicion_score": 0.6503684365984462,
+      "detected": false,
+      "n_poisoned": 1009,
+      "logit_variance_baseline": 5.5810141180730115
+    }
+  ],
+  "shadow_ablation": [
+    {
+      "n_shadows": 3,
+      "mean_score": 0.4481,
+      "std_score": 0.0206,
+      "all_scores": [
+        0.4338,
+        0.4332,
+        0.4772
+      ],
+      "detection_rate": 0.0
+    },
+    {
+      "n_shadows": 5,
+      "mean_score": 0.398,
+      "std_score": 0.0124,
+      "all_scores": [
+        0.4078,
+        0.3806,
+        0.4057
+      ],
+      "detection_rate": 0.0
+    },
+    {
+      "n_shadows": 10,
+      "mean_score": 0.4078,
+      "std_score": 0.0282,
+      "all_scores": [
+        0.436,
+        0.4181,
+        0.3693
+      ],
+      "detection_rate": 0.0
+    }
+  ],
+  "attack_variants": {
+    "fixed_value": {
+      "suspicion_score": 0.43317458830118316,
+      "detected": false,
+      "logit_variance_baseline": 8.488355848236917
+    },
+    "random_value": {
+      "suspicion_score": 0.5163395752701648,
+      "detected": false,
+      "logit_variance_baseline": 6.650072570048139
+    },
+    "blended": {
+      "suspicion_score": 0.42395487461198267,
+      "detected": false,
+      "logit_variance_baseline": 6.97375165814936
+    }
+  },
+  "baseline_comparison": {
+    "rbd_plus_plus": {
+      "auc": 0.96,
+      "scores_backdoored": [
+        0.4338,
+        0.4706,
+        0.4634,
+        0.4889,
+        0.4693
+      ],
+      "scores_clean": [
+        0.4496,
+        0.433,
+        0.2863,
+        0.3549,
+        0.4264
+      ],
+      "roc_fpr": [
+        0.0,
+        0.0,
+        0.0,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "roc_tpr": [
+        0.0,
+        0.2,
+        0.8,
+        0.8,
+        1.0,
+        1.0
+      ]
+    },
+    "logit_variance_baseline": {
+      "auc": 0.8,
+      "scores_backdoored": [
+        6.8973,
+        6.4135,
+        8.1546,
+        6.6971,
+        5.8558
+      ],
+      "scores_clean": [
+        6.2912,
+        6.2912,
+        6.2912,
+        6.2912,
+        6.2912
+      ],
+      "roc_fpr": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "roc_tpr": [
+        0.0,
+        0.2,
+        0.8,
+        0.8,
+        1.0
+      ]
+    },
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "timing": {
+    "poison_s": 0.0,
+    "train_suspect_s": 2.28,
+    "train_shadows_s": 1.34,
+    "distillation_s": 0.09,
+    "scoring_s": 0.0,
+    "total_s": 3.71
+  },
+  "roc_summary": {
+    "rbd_auc": 0.96,
+    "baseline_auc": 0.8,
+    "auc_improvement": 0.16
+  }
+}
