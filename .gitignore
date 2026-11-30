@@ -47,6 +47,23 @@ logs/*.jsonl
 !results/.gitkeep
 !logs/.gitkeep
 
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Early-draft evaluation scripts (superseded by multi_dataset_v2.py)
+evaluation/cross_dataset_experiments.py
+evaluation/multi_dataset_eval.py
+
 # OS / editor
 .DS_Store
 Thumbs.db
